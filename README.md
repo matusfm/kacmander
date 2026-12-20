@@ -58,6 +58,14 @@ sudo apt update && sudo apt install kacmander
 
 Updates come with the normal `sudo apt update && sudo apt upgrade`. The repository itself lives at <https://github.com/matusfm/kacmander-apt>.
 
+## Install (macOS, Homebrew)
+
+```bash
+brew install matusfm/kacmander/kacmander
+```
+
+The formula builds from the tagged source and installs `kacmander`, `kacmanderedit`, `kacmanderview` and `kacmanderdiff`. It does not replace the `midnight-commander` formula.
+
 ## Building from source
 
 The build is the same as upstream. Dependencies and build steps are described
