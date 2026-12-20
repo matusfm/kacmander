@@ -5,4 +5,5 @@
   <rect x="18" y="40" width="64" height="40" rx="5" fill="#0C253F"/>
   <rect x="30" y="48" width="11" height="24" fill="#EEF5F7"/>
   <polygon points="41,60 55,48 64,48 41,70" fill="#EEF5F7"/>
+  <circle cx="71" cy="68" r="5" fill="#7FE0B0"/>
 </svg>
