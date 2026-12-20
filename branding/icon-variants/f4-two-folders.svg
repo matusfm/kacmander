@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="kacmander folders, two panels">
+  <rect width="100" height="100" rx="18" fill="#071A2B"/>
+  <path d="M14 22 H36 L42 28 H14 Z" fill="#186078"/>
+  <rect x="14" y="27" width="34" height="50" rx="4" fill="#186078"/>
+  <path d="M52 22 H74 L80 28 H52 Z" fill="#0B8F63"/>
+  <rect x="52" y="27" width="34" height="50" rx="4" fill="#0C253F"/>
+  <rect x="60" y="36" width="8" height="30" fill="#EEF5F7"/>
+  <polygon points="68,48 76,36 82,36 68,58" fill="#EEF5F7"/>
+  <circle cx="78" cy="68" r="3.5" fill="#7FE0B0"/>
+</svg>
