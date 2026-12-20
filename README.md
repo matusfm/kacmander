@@ -1,3 +1,5 @@
+<p align="center"><img src="branding/kacmander-icon-256.png" width="160" alt="kacmander icon"></p>
+
 # kacmander
 
 A text-mode dual-panel file manager, forked from
