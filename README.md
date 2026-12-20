@@ -58,6 +58,22 @@ sudo apt update && sudo apt install kacmander
 
 Updates come with the normal `sudo apt update && sudo apt upgrade`. The repository itself lives at <https://github.com/matusfm/kacmander-apt>.
 
+## Install (Ubuntu 24.04, Fedora)
+
+Download the package for your system from the
+[releases page](https://github.com/matusfm/kacmander/releases) and install it:
+
+```bash
+sudo apt install ./kacmander_4.8.33-3_ubuntu2404_amd64.deb
+```
+
+```bash
+sudo dnf install ./kacmander-4.8.33-3.fc45.x86_64.rpm
+```
+
+These packages are built from the tagged source with the scripts in
+[`packaging/`](packaging/README.md). They are not in an apt or dnf repository.
+
 ## Install (macOS, Homebrew)
 
 ```bash
@@ -78,7 +94,17 @@ make
 sudo make install
 ```
 
+## Language
+
+The interface is in English. A Slovak translation comes from the upstream
+Midnight Commander catalogue (`po/sk.po`, GPL-3.0) and is installed as
+`/usr/share/locale/sk/LC_MESSAGES/kacmander.mo`. It is used only when the
+locale is Slovak (for example `LANG=sk_SK.UTF-8`, with that locale generated on
+the system). Other translations are not included yet.
+
 ## Status
 
-Early stage. The first step is to rebrand the upstream code. Packaging for an
-apt repository and the new logo come after that.
+Released as 4.8.33-3. Binary packages are on the
+[GitHub releases page](https://github.com/matusfm/kacmander/releases) for
+Debian (also in the apt repository), Ubuntu 24.04 and Fedora 45. The Homebrew
+formula is tested on macOS; Linux Homebrew has not been tested.

@@ -5,11 +5,14 @@ export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 	dh $@
 
 override_dh_auto_configure:
-	dh_auto_configure -- --program-transform-name='s/^mc/kacmander/' --with-screen=ncurses --with-gpm-mouse --disable-nls
-	# po/ is not configured in this tree; translations are left out of this first package
+	dh_auto_configure -- --program-transform-name='s/^mc/kacmander/' --with-screen=ncurses --with-gpm-mouse
+	# po/ does not build with the automake setup here; leave it out of SUBDIRS and compile the catalogues ourselves
 	sed -i 's/^SUBDIRS = po /SUBDIRS = /' Makefile
 
 override_dh_auto_install:
 	dh_auto_install
+	# Slovak translation taken from upstream po/sk.po (GPL-3.0)
+	install -d debian/kacmander/usr/share/locale/sk/LC_MESSAGES
+	msgfmt -o debian/kacmander/usr/share/locale/sk/LC_MESSAGES/kacmander.mo po/sk.po
 	# the helper names are symlinks to "mc", which the package does not ship; point them at kacmander
 	cd debian/kacmander/usr/bin && rm -f mcdiff mcedit mcview && ln -s kacmander kacmanderdiff && ln -s kacmander kacmanderedit && ln -s kacmander kacmanderview
