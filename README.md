@@ -46,6 +46,18 @@ Upstream source: <https://github.com/MidnightCommander/mc>
 This project is not affiliated with or endorsed by the Midnight Commander
 developers.
 
+## Install (Debian, amd64)
+
+```bash
+sudo curl -fsSL -o /usr/share/keyrings/kacmander.gpg https://matusfm.github.io/kacmander-apt/kacmander.gpg && sudo curl -fsSL -o /etc/apt/sources.list.d/kacmander.sources https://matusfm.github.io/kacmander-apt/kacmander.sources
+```
+
+```bash
+sudo apt update && sudo apt install kacmander
+```
+
+Updates come with the normal `sudo apt update && sudo apt upgrade`. The repository itself lives at <https://github.com/matusfm/kacmander-apt>.
+
 ## Building from source
 
 The build is the same as upstream. Dependencies and build steps are described
