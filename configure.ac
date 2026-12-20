@@ -5,7 +5,7 @@ dnl
 dnl 2.64 is required at least for m4_esyscmd_s()
 AC_PREREQ([2.64])
 
-AC_INIT([GNU Midnight Commander], m4_esyscmd_s([./version.sh .]),
+AC_INIT([kacmander (fork of GNU Midnight Commander)], m4_esyscmd_s([./version.sh .]),
         [https://github.com/MidnightCommander/mc/issues], [mc],
         [https://midnight-commander.org])
 

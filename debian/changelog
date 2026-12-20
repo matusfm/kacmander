@@ -1,0 +1,5 @@
+kacmander (4.8.33-1) stable; urgency=medium
+
+  * Initial packaging of the kacmander fork of GNU Midnight Commander 4.8.33.
+
+ -- Matus Kacmar <matus@kacmar.online>  Sat, 20 Dec 2026 12:30:00 +0100

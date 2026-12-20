@@ -1,0 +1,14 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: kacmander (fork of GNU Midnight Commander)
+Upstream-Contact: https://midnight-commander.org/
+Source: https://github.com/matusfm/kacmander
+
+Files: *
+Copyright: 1994-2026 Midnight Commander developers (see upstream AUTHORS)
+           2026 Matus Kacmar (fork changes, branding)
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify it under
+ the terms of the GNU General Public License as published by the Free Software
+ Foundation, either version 3 of the License, or (at your option) any later
+ version. On Debian systems the full text of the GPL-3 license is in
+ /usr/share/common-licenses/GPL-3.

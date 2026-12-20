@@ -1,0 +1,17 @@
+Source: kacmander
+Section: utils
+Priority: optional
+Maintainer: Matus Kacmar <matus@kacmar.online>
+Build-Depends: debhelper-compat (= 13), autoconf, automake, libtool, gettext, pkgconf, libglib2.0-dev, libssh2-1-dev, libncursesw5-dev, libslang2-dev, libgpm-dev, libexpat1-dev, libzstd-dev, libssl-dev
+Standards-Version: 4.7.0
+Homepage: https://github.com/matusfm/kacmander
+Rules-Requires-Root: no
+
+Package: kacmander
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ${perl:Depends}
+Description: text-mode dual-panel file manager (fork of Midnight Commander)
+ kacmander is a fork of GNU Midnight Commander with its own name and colour
+ skin. It keeps the classic two-panel interface known from Norton Commander
+ and Volkov Commander, with an internal editor, viewer, and VFS for archives,
+ FTP and SFTP.
