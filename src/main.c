@@ -237,7 +237,7 @@ main (int argc, char *argv[])
 
     mc_setup_run_mode (argv);  // are we mc? editor? viewer? etc...
 
-    if (!mc_args_parse (&argc, &argv, "mc", &mcerror))
+    if (!mc_args_parse (&argc, &argv, "kacmander", &mcerror))
     {
     startup_exit_falure:
         fprintf (stderr, _ ("Failed to run:\n%s\n"), mcerror->message);

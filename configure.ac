@@ -21,7 +21,7 @@ dnl our INSTALL symlink with the stock GNU file; "-Wportability" and "-Wgnu" kee
 dnl the warnings that "gnu" strictness enables by default
 AM_INIT_AUTOMAKE([foreign -Wportability -Wgnu no-define])
 dnl PACKAGE macro isn't defined if "no-define" is applied
-AC_DEFINE([PACKAGE], ["mc"], [Name of package])
+AC_DEFINE([PACKAGE], ["kacmander"], [Name of package])
 
 dnl Enable silent rules by default (if yes)
 m4_ifdef([AM_SILENT_RULES], [AM_SILENT_RULES([yes])])

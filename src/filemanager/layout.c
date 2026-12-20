@@ -1534,7 +1534,7 @@ update_xterm_title_path (void)
 
         title_path_prepare (&path, &login);
 
-        p = g_strdup_printf ("mc [%s]:%s", login, path);
+        p = g_strdup_printf ("kacmander [%s]:%s", login, path);
         g_free (login);
         g_free (path);
 
