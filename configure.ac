@@ -6,8 +6,8 @@ dnl 2.64 is required at least for m4_esyscmd_s()
 AC_PREREQ([2.64])
 
 AC_INIT([kacmander (fork of GNU Midnight Commander)], m4_esyscmd_s([./version.sh .]),
-        [https://github.com/MidnightCommander/mc/issues], [mc],
-        [https://midnight-commander.org])
+        [https://github.com/matusfm/kacmander/issues], [kacmander],
+        [https://github.com/matusfm/kacmander])
 
 m4_pattern_forbid(MC_)
 AC_CONFIG_MACRO_DIR([m4])
