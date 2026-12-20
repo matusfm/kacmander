@@ -1,3 +1,9 @@
+kacmander (4.8.33-4) stable; urgency=medium
+
+  * Ship the Slovak translation (po/sk.po from upstream), used with a Slovak locale.
+
+ -- Matus Kacmar <matus@kacmar.online>  Sun, 20 Dec 2026 18:00:00 +0100
+
 kacmander (4.8.33-3) stable; urgency=medium
 
   * Install data, config and helper files under kacmander paths (/etc/kacmander,
